@@ -1,4 +1,4 @@
-"""Cấu hình chung (BẢN ĐỀ XUẤT – nếu nhóm đã có config.py thì giữ bản của nhóm)."""
+"""Cấu hình chung ."""
 
 # 3 fold huấn luyện của C-NMC 2019 (tên thư mục con trong C-NMC_training_data)
 FOLDS = ["fold_0", "fold_1", "fold_2"]
