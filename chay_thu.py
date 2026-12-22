@@ -1,5 +1,5 @@
 import sys
-sys.path.insert(0, r"D:\DO_AN_PTXLA\PTXLA_ck\src")
+sys.path.insert(0, r"D:\DO_AN_PTXLA\PTXLA_ck\cnmc-all-classification\src")
 from cnmc_all.data import list_images, count_table, read_rgb
 from cnmc_all import eda, preprocessing as pp
 import cv2, matplotlib.pyplot as plt
